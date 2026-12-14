@@ -50,7 +50,9 @@
 #include <stdint.h>
 #include <stdlib.h>
 #include <stdio.h>
+#ifndef _MSC_VER
 #include <unistd.h>
+#endif
 #include <assert.h>
 #include <string.h>
 #include <sys/time.h>
